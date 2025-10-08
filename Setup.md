@@ -1,4 +1,5 @@
-The following page will determine how to install the OpenChatRoom webapp through a nginx webserver all via docker
+The following page will determine how to install the OpenChatRoom webapp through a nginx webserver all via docker.                             
+**NOTE:** HTTPS configuration has not yet been implemented in the Docker script.
 # Install dependencies (basically only Docker)
 To start the installation, ensure you have docker installed on your machine. You can do this by typing the following command in your cmd/bash:
 ```
@@ -15,5 +16,5 @@ It should, after a small amount of time, answer with this: `Loaded image: opench
 ```
 docker run --name openchatroom-client -d -p <port>:8080 openchatroom-client
 ```
-Please replace the port by the forwarded port on your machine's network (Port 80 for HTTP and port 443 for HTTPS are the standards if you don't want any trouble with port typing in the URL)                               
+Please replace the port by the forwarded port on your machine's network (Port 80 for HTTP and port 443 for HTTPS are the standards if you don't want any trouble typing ports in the URL)                               
 And voilà, your web app should now be up and running.
